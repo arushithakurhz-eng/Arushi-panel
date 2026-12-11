@@ -1,4 +1,4 @@
-# JTG Panel
+# arushi  Panel
 
 Made by Jishnu
 
@@ -42,7 +42,7 @@ Menu Options:
    npm run createuser
    ```
 
-5. Start the server (Port 6767):
+5. Start the server (Port 6768):
    ```bash
    npm run start
    ```
